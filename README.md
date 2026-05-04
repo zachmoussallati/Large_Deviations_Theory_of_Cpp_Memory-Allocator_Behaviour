@@ -1,6 +1,6 @@
 # Large Deviations Theory of C++ Memory Allocator Behaviour
 
-[Read the full paper here][https://drive.google.com/file/d/1FieST-yVUSsM5vAd5FcBx7zF3wcgLFq-/view?usp=sharing]
+[Read the full paper here](https://drive.google.com/file/d/1FieST-yVUSsM5vAd5FcBx7zF3wcgLFq-/view?usp=sharing)
 
 Companion codebase for the paper of the same name. The C++ harness instruments
 four memory allocators under a Markov-modulated workload and emits per-allocation
