@@ -1,0 +1,12 @@
+build/
+data/*.csv
+data/derived/
+figures/*.pdf
+figures/*.png
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.exe
+*.obj
+*.o
